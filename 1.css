@@ -1,0 +1,74 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5; /* Light grey background */
+    color: #333;
+    text-align: center;
+}
+
+header {
+    background-color: #507dff; /* A rich blue for the header */
+    color: white;
+    padding: 25px 0;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.2em;
+    font-weight: 500;
+}
+
+.profile-card {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* Elevated shadow */
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-img {
+    border-radius: 50%; /* Makes the image round */
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    margin-bottom: 25px;
+    border: 6px solid #507dff; /* Accent border */
+    transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.05); /* Subtle hover effect */
+}
+
+.bio {
+    text-align: justify; /* Justified text for a professional look */
+    max-width: 650px;
+    padding: 0 10px;
+    line-height: 1.6;
+}
+
+.bio h2 {
+    color: #507dff;
+    border-bottom: 3px solid #e0e0e0;
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+footer {
+    margin-top: 50px;
+    padding: 15px 0;
+    background-color: #333;
+    color: #ccc;
+    text-align: center;
+    width: 100%;
+    font-size: 0.9em;
+}

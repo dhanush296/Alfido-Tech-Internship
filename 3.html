@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Color Generator</title>
+    <style>
+        body {
+            /* Ensures the body takes up the full viewport height */
+            min-height: 100vh; 
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-color: #f0f0f0; /* Default starting color */
+            transition: background-color 0.7s ease; /* Smooth transition for color change */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+        }
+        h1 {
+            margin-bottom: 30px;
+        }
+        #color-btn {
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            background-color: #507dff; /* Using the color from Task 1/2 */
+            color: white;
+            box-shadow: 0 5px #3a68e0;
+            transition: background-color 0.3s, box-shadow 0.1s, transform 0.1s;
+        }
+        #color-btn:hover {
+            background-color: #3a68e0;
+        }
+        #color-btn:active {
+            /* Pressed effect */
+            box-shadow: 0 2px #3a68e0;
+            transform: translateY(3px);
+        }
+        #color-display {
+            margin-top: 20px;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Click the Button to Change the Background Color! 🎨</h1>
+    <button id="color-btn">Generate Random Color</button>
+    <div id="color-display">Current Color: #f0f0f0</div>
+
+    <script src="3.js"></script>
+</body>
+</html>
